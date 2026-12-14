@@ -26,4 +26,6 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
+      - name: Allow the uploaded artifact to become available to Pages
+        run: sleep 20
       - uses: actions/deploy-pages@v4
